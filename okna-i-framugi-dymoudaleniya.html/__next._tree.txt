@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/227jhjffz3ib-.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/1rnxhiuq90tou.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/inncons-project-2023.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"okna-i-framugi-dymoudaleniya.html","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"HEQ76eWJ1_9FonwaRFbZw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2d6bDsPH9Ym-HQwXNqHJf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
