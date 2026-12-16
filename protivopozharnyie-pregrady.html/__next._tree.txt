@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/30ftv3vto5_pt.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/3xys5n9x6ruxa.css","style"]
 :HL["/inncons-site-preview/images/inncons-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/inncons-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/inncons-project-2020.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"protivopozharnyie-pregrady.html","s":[]},"h":64,"c":"$Q2"}]]
-0:{"b":"-7Hd8c7OFe9-4fXR3sKi3","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"XbbPbTIfNc8nxLuvAV1Zu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
