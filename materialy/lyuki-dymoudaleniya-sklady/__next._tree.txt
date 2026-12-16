@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/3aspppfa7dzeg.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/0hvbx9oteez__.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/news-warehouse.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/lyuki-dymoudaleniya-sklady","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"61NjJl04h7z7jHC063f2a","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"LATJ8FoKgGmjCSnkKjMU8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
