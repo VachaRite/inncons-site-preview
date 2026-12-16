@@ -4,4 +4,4 @@
 :HL["/inncons-site-preview/images/news-skylights.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/avtomatizirovannye-framugi","s":[]},"h":64,"c":"$Q2"}]]
-0:{"b":"mDyJM4OL_QwpT9j80y7jA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"3jY_VwgWOgWW8mL3nOvNs","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
