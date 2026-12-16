@@ -1,0 +1,7 @@
+:HL["/inncons-site-preview/_next/static/chunks/30ftv3vto5_pt.css","style"]
+:HL["/inncons-site-preview/images/inncons-logo-red.svg","image"]
+:HL["/inncons-site-preview/images/inncons-logo-white.svg","image"]
+:HL["/inncons-site-preview/images/news-gazpromneft.jpg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/lyuki-dymoudaleniya-azs","s":[]},"h":64,"c":"$Q2"}]]
+0:{"b":"mDyJM4OL_QwpT9j80y7jA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
