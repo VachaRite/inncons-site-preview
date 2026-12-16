@@ -1,7 +1,6 @@
-:HL["/inncons-site-preview/_next/static/chunks/0hvbx9oteez__.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/3-ge2pan9s2f8.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
-:HL["/inncons-site-preview/images/inncons-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/editorial/139c114efe568304.jpg","image"]
 :HL["/inncons-site-preview/images/news-gazpromneft.jpg","image"]
 :HL["/inncons-site-preview/images/news-skylights.jpg","image"]
@@ -10,4 +9,4 @@
 :HL["/inncons-site-preview/images/news-warehouse.jpg","image"]
 :HL["/inncons-site-preview/images/inncons-main.jpg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"LATJ8FoKgGmjCSnkKjMU8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8fosywAPf7QpQlIwwqmDp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
