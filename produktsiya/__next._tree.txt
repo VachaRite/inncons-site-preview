@@ -1,10 +1,10 @@
 :HL["/inncons-site-preview/_next/static/chunks/2wazcw9_a9k7u.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
-:HL["/inncons-site-preview/images/luki_120_120.jpg","image"]
+:HL["/inncons-site-preview/images/seo-e59ad9b9aae28f56.jpg","image"]
 :HL["/inncons-site-preview/images/inncons-triangle.jpg","image"]
 :HL["/inncons-site-preview/images/inncons-project-2023.jpg","image"]
 :HL["/inncons-site-preview/images/inncons-project-2020.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"produktsiya","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"jRPTO4igBa3nxuIRv7G64","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"PdCdEros_NHqJL2rf3wSG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
