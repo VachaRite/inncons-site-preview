@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/2byf4m0mxu7_t.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/227jhjffz3ib-.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/news-gazpromneft.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/lyuki-dymoudaleniya-azs","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"hzCgf2LUbBtnlg25Oag6d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HEQ76eWJ1_9FonwaRFbZw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

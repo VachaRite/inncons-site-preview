@@ -1,50 +1,49 @@
 1:"$Sreact.fragment"
 2:"/inncons-site-preview/_next/static/chunks/0ms-miasx-puu.js"
-3:"/inncons-site-preview/_next/static/chunks/06-6340sfadgc.js"
+3:"/inncons-site-preview/_next/static/chunks/34qzhs34ccun7.js"
 4:I[22016,["$2","$3"],""]
 5:I[56897,["$2","$3"],"default"]
 6:I[39756,["$2"],"default"]
 7:I[37457,["$2"],"default"]
-15:"ViewportBoundary"
-16:I[97367,["$2"],"$15"]
-17:"MetadataBoundary"
-18:I[97367,["$2"],"$17"]
-19:"$Sreact.suspense"
-:HL["/inncons-site-preview/_next/static/chunks/2byf4m0mxu7_t.css","style"]
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:"$Sreact.suspense"
+:HL["/inncons-site-preview/_next/static/chunks/227jhjffz3ib-.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 9:X
 c:X
 c:C
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"content","className":"inner-page   ","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"breadcrumbs","children":["$Le",["$Lf"]]}],"$L10","$L11"]}]}],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"content","className":"inner-page   ","children":["$","div",null,{"className":"wrap","children":["$Le","$Lf","$L10"]}]}],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
 a:[["children",{"s":{"n":"slug","t":"c","k":"politika-konfidencialnosti","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/inncons-site-preview/_next/static/chunks/2byf4m0mxu7_t.css","precedence":"next"}],["$","script","script-0",{"src":"/inncons-site-preview/_next/static/chunks/0ms-miasx-puu.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ООО «Стройинновации»\",\"alternateName\":\"Inncons\",\"url\":\"https://test.inncons.ru/\",\"email\":\"info@inncons.ru\",\"telephone\":\"+78001002858\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Нижний Новгород\",\"streetAddress\":\"ул. Коминтерна, д. 39\",\"addressCountry\":\"RU\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Inncons\",\"url\":\"https://test.inncons.ru/\",\"inLanguage\":\"ru-RU\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Перейти к содержанию"}],["$","header",null,{"className":"header site-header","children":["$","div",null,{"className":"wrap site-header-inner","children":[["$","div",null,{"className":"site-header-contact","children":[["$","span",null,{"children":"Нижний Новгород · Поставка по России"}],["$","div",null,{"children":[["$","a",null,{"href":"mailto:info@inncons.ru","children":"info@inncons.ru"}],["$","a",null,{"href":"tel:88001002858","children":"8 800 100-28-58"}]]}]]}],["$","div",null,{"className":"site-header-main","children":[["$","$L4",null,{"className":"site-header-logo","href":"/","aria-label":"Стройинновации — главная","children":["$","img",null,{"src":"/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","alt":"Стройинновации"}]}],["$","$L5",null,{}]]}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"wrap not-found","children":[["$","p",null,{"className":"eyebrow","children":"404 / СТРАНИЦА НЕ НАЙДЕНА"}],["$","h1",null,{"children":"Похоже, адрес изменился"}],["$","p",null,{"children":"Перейдите в каталог оборудования или вернитесь на главную страницу."}],["$","$L4",null,{"className":"button","href":"/","children":"На главную ↗"}]]}],[]]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"wrap footer-grid","children":[["$","div",null,{"children":[["$","$L4",null,{"className":"brand brand-light","href":"/","aria-label":"Стройинновации — главная","children":["$","img",null,{"className":"brand-logo","src":"/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","alt":"Стройинновации"}]}],["$","p",null,{"children":["Оборудование для дымоудаления",["$","br",null,{}],"и пожарной безопасности"]}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Продукция"}],["$","$L4",null,{"href":"/produktsiya/","children":"Каталог продукции и цены"}],["$","$L4",null,{"href":"/zenitnye-fonari/","children":"Зенитные фонари и дымоудаление"}],["$","$L4",null,{"href":"/protivopozharnyie-klapanyi.html/","children":"Противопожарные клапаны"}],["$","$L4",null,{"href":"/protivopozharnyie-pregrady.html/","children":"Противопожарные преграды"}],["$","$L4",null,{"href":"/sbornyie-rezervuaryi.html/","children":"Сборные резервуары"}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Inncons"}],["$","$L4",null,{"href":"/proekty/","children":"Наши проекты"}],["$","$L4",null,{"href":"/novosti.html","children":"Полезные материалы"}],["$","$L4",null,{"href":"/o-kompanii.html","children":"О компании"}],["$","$L4",null,{"href":"/kontaktyi.html","children":"Контакты"}],["$","$L4",null,{"href":"/raschet/","children":"Запросить расчёт"}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Связаться"}],["$","a",null,{"href":"tel:88001002858","children":"8 800 100-28-58"}],["$","a",null,{"href":"mailto:info@inncons.ru","children":"info@inncons.ru"}],["$","span",null,{"children":"Нижний Новгород, ул. Коминтерна, д. 39"}]]}]]}],["$","div",null,{"className":"wrap copyright","children":[["$","span",null,{"children":"© ООО «Стройинновации»"}],["$","span",null,{"children":"Инженерные решения для объектов и проектных задач."}]]}]]}],false]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Политика конфиденциальности"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}],"$L27"]}],null]}],"p":"$@28","v":null,"s":"$9"}},"u":"$@29","b":"hzCgf2LUbBtnlg25Oag6d"}
-2a:I[97367,["$2"],"OutletBoundary"]
-e:["$","$L4",null,{"href":"/","children":"Главная"}]
-f:["$","span","Политика конфиденциальности",{"children":[" / ","Политика конфиденциальности"]}]
-10:["$","header",null,{"className":"page-hero","children":[["$","p",null,{"className":"eyebrow","children":["INNCONS / ","ИНЖЕНЕРНЫЕ РЕШЕНИЯ"]}],["$","h1",null,{"children":"Политика конфиденциальности"}],"$undefined",false]}]
-11:["$","div",null,{"className":"about-panel","children":[["$","h2",null,{"children":"Документы оператора"}],["$","p",null,{"children":"На действующем сайте опубликована политика конфиденциальности ООО «Стройинновации» и пользовательское соглашение. При переносе нужно сохранить актуальные редакции и проверить ссылки на них."}],["$","p",null,{"children":"Перед включением онлайн-формы подключить утверждённое согласие и проверить фактический маршрут передачи обращений."}]]}]
-12:["$","script","script-0",{"src":"/inncons-site-preview/_next/static/chunks/06-6340sfadgc.js","async":true}]
-13:["$","$L2a",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-1a:["$","meta","1",{"name":"description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
-1b:["$","meta","2",{"name":"application-name","content":"Inncons"}]
-1c:["$","meta","3",{"name":"robots","content":"noindex, follow"}]
-1d:["$","link","4",{"rel":"canonical","href":"https://test.inncons.ru/politika-konfidencialnosti/"}]
-1e:["$","meta","5",{"property":"og:title","content":"Политика конфиденциальности"}]
-1f:["$","meta","6",{"property":"og:description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
-20:["$","meta","7",{"property":"og:url","content":"https://test.inncons.ru/politika-konfidencialnosti/"}]
-21:["$","meta","8",{"property":"og:site_name","content":"Inncons"}]
-22:["$","meta","9",{"property":"og:locale","content":"ru_RU"}]
-23:["$","meta","10",{"property":"og:type","content":"website"}]
-24:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
-25:["$","meta","12",{"name":"twitter:title","content":"Политика конфиденциальности"}]
-26:["$","meta","13",{"name":"twitter:description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
-27:null
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/inncons-site-preview/_next/static/chunks/227jhjffz3ib-.css","precedence":"next"}],["$","script","script-0",{"src":"/inncons-site-preview/_next/static/chunks/0ms-miasx-puu.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ООО «Стройинновации»\",\"alternateName\":\"Стройинновация\",\"url\":\"https://test.inncons.ru/\",\"email\":\"info@inncons.ru\",\"telephone\":\"+78001002858\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Нижний Новгород\",\"streetAddress\":\"ул. Коминтерна, д. 39\",\"addressCountry\":\"RU\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Стройинновация\",\"url\":\"https://test.inncons.ru/\",\"inLanguage\":\"ru-RU\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Перейти к содержанию"}],["$","header",null,{"className":"header site-header","children":["$","div",null,{"className":"wrap site-header-inner","children":[["$","div",null,{"className":"site-header-contact","children":[["$","span",null,{"children":"Нижний Новгород · Поставка по России"}],["$","div",null,{"children":[["$","a",null,{"href":"mailto:info@inncons.ru","children":"info@inncons.ru"}],["$","a",null,{"href":"tel:88001002858","children":"8 800 100-28-58"}]]}]]}],["$","div",null,{"className":"site-header-main","children":[["$","$L4",null,{"className":"site-header-logo","href":"/","aria-label":"Стройинновации — главная","children":["$","img",null,{"src":"/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","alt":"Стройинновации"}]}],["$","$L5",null,{}]]}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"wrap not-found","children":[["$","p",null,{"className":"eyebrow","children":"404 / СТРАНИЦА НЕ НАЙДЕНА"}],["$","h1",null,{"children":"Похоже, адрес изменился"}],["$","p",null,{"children":"Перейдите в каталог оборудования или вернитесь на главную страницу."}],["$","$L4",null,{"className":"button","href":"/","children":"На главную ↗"}]]}],[]]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"wrap footer-grid","children":[["$","div",null,{"children":[["$","$L4",null,{"className":"brand brand-light","href":"/","aria-label":"Стройинновации — главная","children":["$","img",null,{"className":"brand-logo","src":"/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","alt":"Стройинновации"}]}],["$","p",null,{"children":["Оборудование для дымоудаления",["$","br",null,{}],"и пожарной безопасности"]}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Продукция"}],["$","$L4",null,{"href":"/produktsiya/","children":"Каталог продукции и цены"}],["$","$L4",null,{"href":"/zenitnye-fonari/","children":"Зенитные фонари и дымоудаление"}],["$","$L4",null,{"href":"/protivopozharnyie-klapanyi.html/","children":"Противопожарные клапаны"}],["$","$L4",null,{"href":"/protivopozharnyie-pregrady.html/","children":"Противопожарные преграды"}],["$","$L4",null,{"href":"/sbornyie-rezervuaryi.html/","children":"Сборные резервуары"}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Стройинновация"}],["$","$L4",null,{"href":"/proekty/","children":"Наши проекты"}],["$","$L4",null,{"href":"/novosti.html","children":"Полезные материалы"}],["$","$L4",null,{"href":"/o-kompanii.html","children":"О компании"}],["$","$L4",null,{"href":"/kontaktyi.html","children":"Контакты"}],["$","$L4",null,{"href":"/raschet/","children":"Запросить расчёт"}]]}],["$","div",null,{"children":[["$","b",null,{"children":"Связаться"}],["$","a",null,{"href":"tel:88001002858","children":"8 800 100-28-58"}],["$","a",null,{"href":"mailto:info@inncons.ru","children":"info@inncons.ru"}],["$","span",null,{"children":"Нижний Новгород, ул. Коминтерна, д. 39"}]]}]]}],["$","div",null,{"className":"wrap copyright","children":[["$","span",null,{"children":"© ООО «Стройинновации»"}],["$","span",null,{"children":"Инженерные решения для объектов и проектных задач."}]]}]]}],false]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Политика конфиденциальности"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],"$L26"]}],null]}],"p":"$@27","v":null,"s":"$9"}},"u":"$@28","b":"HEQ76eWJ1_9FonwaRFbZw"}
+29:I[97367,["$2"],"OutletBoundary"]
+e:["$","div",null,{"className":"breadcrumbs","children":[["$","$L4",null,{"href":"/","children":"Главная"}],[["$","span","Политика конфиденциальности",{"children":[" / ","Политика конфиденциальности"]}]]]}]
+f:["$","header",null,{"className":"page-hero","children":[["$","p",null,{"className":"eyebrow","children":["СТРОЙИННОВАЦИЯ / ","ИНЖЕНЕРНЫЕ РЕШЕНИЯ"]}],["$","h1",null,{"children":"Политика конфиденциальности"}],"$undefined",false]}]
+10:["$","div",null,{"className":"about-panel","children":[["$","h2",null,{"children":"Документы оператора"}],["$","p",null,{"children":"На действующем сайте опубликована политика конфиденциальности ООО «Стройинновации» и пользовательское соглашение. При переносе нужно сохранить актуальные редакции и проверить ссылки на них."}],["$","p",null,{"children":"Перед включением онлайн-формы подключить утверждённое согласие и проверить фактический маршрут передачи обращений."}]]}]
+11:["$","script","script-0",{"src":"/inncons-site-preview/_next/static/chunks/34qzhs34ccun7.js","async":true}]
+12:["$","$L29",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+19:["$","meta","1",{"name":"description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
+1a:["$","meta","2",{"name":"application-name","content":"Стройинновация"}]
+1b:["$","meta","3",{"name":"robots","content":"noindex, follow"}]
+1c:["$","link","4",{"rel":"canonical","href":"https://test.inncons.ru/politika-konfidencialnosti/"}]
+1d:["$","meta","5",{"property":"og:title","content":"Политика конфиденциальности"}]
+1e:["$","meta","6",{"property":"og:description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
+1f:["$","meta","7",{"property":"og:url","content":"https://test.inncons.ru/politika-konfidencialnosti/"}]
+20:["$","meta","8",{"property":"og:site_name","content":"Стройинновация"}]
+21:["$","meta","9",{"property":"og:locale","content":"ru_RU"}]
+22:["$","meta","10",{"property":"og:type","content":"website"}]
+23:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","12",{"name":"twitter:title","content":"Политика конфиденциальности"}]
+25:["$","meta","13",{"name":"twitter:description","content":"Политика обработки персональных данных ООО «Стройинновации»."}]
+26:null
 9:300
-2b:null
-29:true
+2a:null
+28:true
 9:C
 b:"$undefined"
 8:"$undefined"
-28:"$undefined"
-14:"$undefined"
+27:"$undefined"
+13:"$undefined"
