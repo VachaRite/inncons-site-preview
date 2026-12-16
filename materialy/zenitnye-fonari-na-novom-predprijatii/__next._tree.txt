@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/1rnxhiuq90tou.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/0c-19f1lq3bvo.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/news-skylights.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/zenitnye-fonari-na-novom-predprijatii","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"2d6bDsPH9Ym-HQwXNqHJf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ewLS2OASJTrYJ8fxCOkT9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
