@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-17 17:17">
+  <shop>
+    <name>Стройинновация</name>
+    <company>ООО «Стройинновации»</company>
+    <url>https://vacharite.github.io/inncons-site-preview/</url>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Зенитные фонари и дымоудаление</category>
+      <category id="2">Противопожарные клапаны</category>
+      <category id="3">Противопожарные преграды</category>
+      <category id="4">Сборные резервуары</category>
+    </categories>
+    <offers>
+      <offer id="101" available="false">
+        <url>https://vacharite.github.io/inncons-site-preview/produktsiya/zenitnyy-fonar/</url>
+        <price>8500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/5f82f00ca154a947.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/fcfd0318b5c143a8.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/6af98f237eb26ffb.jpg</picture>
+        <name>Зенитный фонарь</name>
+        <description>Пропускает дневной свет через кровлю склада, цеха или торгового зала. Размер и форму фонаря подбираем по плану кровли. Цена от 8 500 ₽ / м².</description>
+        <property name="Освещение">Естественное</property>
+        <property name="Единица расчёта">м²</property>
+      </offer>
+      <offer id="104" available="false">
+        <url>https://vacharite.github.io/inncons-site-preview/produktsiya/lyuk-dymoudaleniya/</url>
+        <price>65000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/139c114efe568304.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/4fdfd42673efdc52.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/c5f4d598aca24667.jpg</picture>
+        <name>Люк дымоудаления</name>
+        <description>Кровельный люк для отвода дыма и тепла. Одностворчатое или двухстворчатое исполнение подбираем по проекту здания. Цена от 65 000 ₽ / шт..</description>
+        <property name="Размещение">Кровля</property>
+        <property name="Единица расчёта">шт.</property>
+      </offer>
+      <offer id="301" available="false">
+        <url>https://vacharite.github.io/inncons-site-preview/produktsiya/protivopozharnoe-osteklenie/</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/cf2264d4d2d618a3.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/b3b0fe46b50c19d8.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/8b86eeec2b9f7b1d.jpg</picture>
+        <name>Противопожарное остекление</name>
+        <description>Светопрозрачные конструкции для противопожарных преград. Состав стекла и профиль подбираем по требуемой огнестойкости. Цена от 15 000 ₽ / м².</description>
+        <property name="Конструкция">Светопрозрачная</property>
+        <property name="Единица расчёта">м²</property>
+      </offer>
+      <offer id="302" available="false">
+        <url>https://vacharite.github.io/inncons-site-preview/produktsiya/protivopozharnaya-shtora/</url>
+        <price>8000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/9f461a84f54f953f.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/911b270e107f773a.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/697a4e2fb9330634.jpg</picture>
+        <name>Противопожарная штора</name>
+        <description>Закрывает проём при срабатывании пожарной автоматики. В поднятом положении оставляет проход свободным. Цена от 8 000 ₽ / м².</description>
+        <property name="Назначение">Перекрытие проёма</property>
+        <property name="Единица расчёта">м²</property>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

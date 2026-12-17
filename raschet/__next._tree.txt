@@ -1,6 +1,6 @@
-:HL["/inncons-site-preview/_next/static/chunks/1gh4sljeif75u.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/0kh9w140zzw1m.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"c","k":"raschet","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"QtO5GEV8xxT_B2W1c3ySk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"slug","t":"c","k":"raschet","s":["yandex.xml"]},"h":96,"c":"$Q2"}]]
+0:{"b":"q2nOLCgLphuwMVXFwouOF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
