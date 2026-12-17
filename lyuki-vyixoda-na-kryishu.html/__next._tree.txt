@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/0kh9w140zzw1m.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/39rmgkyp5f30f.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/inncons-project-2020.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"lyuki-vyixoda-na-kryishu.html","s":["yandex.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"q2nOLCgLphuwMVXFwouOF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BFSg0Dfi8QFqJY8SSMgsh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
