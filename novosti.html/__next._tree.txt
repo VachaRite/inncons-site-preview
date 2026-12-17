@@ -3,4 +3,4 @@
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"novosti.html","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"VpTgqdoCR8pNsfNWQlniQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5UGtj0ybY-cMvsivUSFa8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
