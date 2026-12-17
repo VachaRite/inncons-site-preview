@@ -1,8 +1,8 @@
-:HL["/inncons-site-preview/_next/static/chunks/05lvxpxlxw6xd.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/1gh4sljeif75u.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 :HL["/inncons-site-preview/images/editorial/c5f4d598aca24667.jpg","image"]
 :HL["/inncons-site-preview/images/editorial/9ef398842fc55e70.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/hatch-one-vs-two","s":[]},"h":96,"c":"$Q2"}]]
-0:{"b":"5UGtj0ybY-cMvsivUSFa8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QtO5GEV8xxT_B2W1c3ySk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
