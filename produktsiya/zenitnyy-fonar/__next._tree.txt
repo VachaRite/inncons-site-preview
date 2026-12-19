@@ -4,4 +4,4 @@
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"produktsiya/zenitnyy-fonar","s":["yandex.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"R3M8vmMiEORR9UmhvXt1T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"T9UJWJUy81sO6QMsu5m0s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
