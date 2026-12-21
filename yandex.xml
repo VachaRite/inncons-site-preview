@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 21:09">
+<yml_catalog date="2026-12-21 21:59">
   <shop>
     <name>Стройинновация</name>
     <company>ООО «Стройинновации»</company>
@@ -30,6 +30,8 @@
         <price>65000</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/f597572d6040c8cf.jpg</picture>
+        <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/6f06fb167e074c19.jpg</picture>
         <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/139c114efe568304.jpg</picture>
         <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/4fdfd42673efdc52.jpg</picture>
         <picture>https://vacharite.github.io/inncons-site-preview/images/editorial/c5f4d598aca24667.jpg</picture>

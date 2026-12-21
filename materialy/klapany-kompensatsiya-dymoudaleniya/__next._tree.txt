@@ -1,7 +1,7 @@
-:HL["/inncons-site-preview/_next/static/chunks/14qhwdm2y9vsi.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/3so-6zymj6sh8.css","style"]
 :HL["/inncons-site-preview/_next/static/chunks/1ou9ts0d92ktn.css","style"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
 :HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"materialy/klapany-kompensatsiya-dymoudaleniya","s":["yandex.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"ZoUAGI3df-BEb1SmOxCs5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qfv2NO7lQ37TbsAI6ImL6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
