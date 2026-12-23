@@ -1,0 +1,7 @@
+:HL["/inncons-site-preview/_next/static/chunks/277u5wa1xif6_.css","style"]
+:HL["/inncons-site-preview/_next/static/chunks/13h093v-l-yhb.css","style"]
+:HL["/inncons-site-preview/images/stroyinnovatsii-logo-red.svg","image"]
+:HL["/inncons-site-preview/images/stroyinnovatsii-logo-white.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"produktsiya/tochechnyy-zenitnyy-fonar","s":["yandex.xml"]},"h":64,"c":"$Q2"}]]
+0:{"b":"lFsHTDo8jJ74yD1I_HaMK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
